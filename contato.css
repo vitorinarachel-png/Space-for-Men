@@ -1,0 +1,154 @@
+header{
+    background-color: #bbbbbb;
+    padding: 20px 0;
+}
+
+.caixa{
+    position: relative;
+    width: 940px;
+    margin: 0 auto;
+    
+    
+
+}
+
+
+nav{
+    position: absolute;
+    top: 126px;
+    right: 0;
+
+}
+nav li{
+    display: inline;
+    margin: 0 0 0 15px;
+}
+
+nav a{
+    text-transform: uppercase;
+    color: #000000;
+    font-size: 22px;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: #c78c19;
+    text-decoration: underline;
+}
+
+main{
+    width: 940px;
+    margin: 0 auto;
+}
+
+ form{
+    margin: 40px 0;
+ }
+
+form label, form legend {
+    display: block;
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.input-padrao{
+    display: block;
+    margin: 0 0 20px;
+    padding: 10px 20px;
+    width: 50%;
+}
+
+.checkbox{
+    margin: 20px 0;
+}
+
+.enviar{
+    width: 40%;
+    padding: 15px 0;
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.enviar:hover{
+    background-color: darkorange;
+    transform: scale(1.1) rotate(5deg);
+    
+}
+
+table{
+    /* aumento o espaço externo tanto para cima com para baixo */
+    margin: 20px  0 40px;
+}
+
+thead{
+    /*  colocamos uma cor de fundo no cabeçalho da tabela*/
+    background-color: #555555;
+    /* mudamos a cor da letra para branco */
+    color: white;
+    /* Demos um peso para fonte(deixamos mais incorpada)*/
+    font-weight: bold;
+}
+
+td, th{
+    /* colocamos uma borda em nossa tabela da cor preta*/
+    border: solid 1px #000000;
+    /* aumentamos o espaço interno da nossa tabela*/
+    padding: 8px 15px;
+
+}
+
+
+footer{
+    text-align: center;
+  background-image: url(./img/bg.jpg);
+  padding: 40px 0;
+
+ 
+
+}
+
+.copy{
+    color: #ffffff;
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .caixa{
+        width: auto;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    nav{
+        position: static;
+    }
+
+    main{
+        width: auto;
+        padding: 0 0 0 30px;
+    }
+
+    .input-padrão{
+        width: 90%;
+        padding: 10px;
+    }
+
+    .enviar{
+        width: 80%;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+
+    
+}
